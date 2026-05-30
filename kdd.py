@@ -1,4 +1,4 @@
-# Script principal conforme trabalho
+# Script principal conforme trabalho DGT2819
 import time
 
 def sort_nativo(lista):
